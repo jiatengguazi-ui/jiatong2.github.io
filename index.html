@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Emotion System</title>
+
+<style>
+
+body{
+background:black;
+color:white;
+font-family:monospace;
+text-align:center;
+margin-top:100px;
+}
+
+h1{
+color:cyan;
+}
+
+button{
+padding:15px 30px;
+font-size:18px;
+background:white;
+border:none;
+cursor:pointer;
+margin-top:30px;
+}
+
+.glitch{
+animation:glitch 0.2s infinite;
+}
+
+@keyframes glitch{
+
+0%{transform:translate(2px,0)}
+25%{transform:translate(-2px,2px)}
+50%{transform:translate(2px,-2px)}
+75%{transform:translate(-2px,0)}
+100%{transform:translate(0,0)}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>AI EMOTION MONITOR</h1>
+
+<h2 id="status">
+SYSTEM STATUS : STABLE
+</h2>
+
+<p id="log">
+Emotion Scan Ready
+</p>
+
+<button onclick="crashSystem()">
+TRIGGER SYSTEM CRASH
+</button>
+
+<script>
+
+function crashSystem(){
+
+document.getElementById("status").innerHTML =
+"SYSTEM STATUS : CRASHING";
+
+document.getElementById("status").style.color="red";
+
+document.getElementById("log").innerHTML =
+"⚠ ERROR ⚠ EMOTION SYSTEM FAILURE";
+
+document.body.classList.add("glitch");
+
+}
+
+</script>
+
+</body>
+
+</html>
